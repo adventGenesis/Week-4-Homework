@@ -1,0 +1,69 @@
+
+
+h2 {
+    color: rgb(130, 255, 105);
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 0;
+    margin-left: 20px;
+}
+p {
+    color: #008282;
+}
+aside {
+    background-color: lavender;
+    max-width: 500px;
+}
+
+body {
+    position: relative;
+    top: 40px;
+    left: 40px;
+}
+
+p { 
+font-size:large; 
+text-decoration: none; 
+font-weight: bold;
+}
+.boxy.square {
+    border: 2px solid red;
+    border-radius: 15px;
+}
+
+p {
+    list-style-type: none;  /*removes the bullets from the list*/
+    margin: 10;  /* removes default margin*/
+    padding: 10; /* removes default padding*/
+}
+
+h1 {
+font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    position: relative;
+}
+
+header {
+    background-color: rgb(250, 230, 240);
+}
+
+section {
+    background-color: rgb(195, 182, 255);
+}
+
+article {
+    background-color: rgb(252, 96, 96);
+}
+
+aside {
+    background-color: rgb(117, 117, 197);
+    max-width: 500px;
+}
+
+div {
+    background-color: rgb(173, 28, 137);
+    max-width: 80%;
+}
+
